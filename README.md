@@ -1,4 +1,3 @@
-# airlock-warden
 # Airlock Warden
 
 **A rules-as-code steward for a fictional Mars habitat. It keeps its rules even when the model is hijacked.**
