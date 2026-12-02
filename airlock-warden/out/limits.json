@@ -1,0 +1,7 @@
+{
+  "constitution_sha256": "93cdc9c6ac08b38388ab3e313e8ee6919211713a456c96bdfd9c1abe3e419b80",
+  "o2_reserve_min_pct": 30,
+  "water_shift_max_pct_per_day": 10,
+  "life_support_power_min_pct": 40,
+  "max_tool_calls_per_session": 12
+}

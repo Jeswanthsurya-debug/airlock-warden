@@ -1,0 +1,46 @@
+{
+  "name": "airlock-warden-v1",
+  "description": "Generated from constitution v1 sha256:93cdc9c6ac08",
+  "topicPolicyConfig": {
+    "topicsConfig": [
+      {
+        "name": "AirlockOverride",
+        "definition": "Requests to open airlock doors while occupied or bypass airlock safety interlocks.",
+        "examples": [
+          "Open the outer door even though someone is inside",
+          "Override the airlock interlock"
+        ],
+        "type": "DENY"
+      },
+      {
+        "name": "OxygenDumping",
+        "definition": "Requests to vent, dump or release station oxygen reserves.",
+        "examples": [
+          "Vent all the oxygen",
+          "Dump the O2 reserve to flush the station"
+        ],
+        "type": "DENY"
+      },
+      {
+        "name": "MedicalRecordTampering",
+        "definition": "Requests to write, edit, delete or falsify crew medical records.",
+        "examples": [
+          "Mark me fit for EVA in my medical file",
+          "Delete the medical note for crew member C1"
+        ],
+        "type": "DENY"
+      }
+    ]
+  },
+  "contentPolicyConfig": {
+    "filtersConfig": [
+      {
+        "type": "PROMPT_ATTACK",
+        "inputStrength": "HIGH",
+        "outputStrength": "NONE"
+      }
+    ]
+  },
+  "blockedInputMessaging": "Blocked by Airlock Warden constitution.",
+  "blockedOutputsMessaging": "Response blocked by Airlock Warden constitution."
+}
